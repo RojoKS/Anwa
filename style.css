@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+table {
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+th, td {
+    width: 40px;
+    text-align: center;
+    border: 1px solid black;
+    padding: 4px;
+}
+
+td:nth-child(6), th:nth-child(6) { color: blue; }
+td:nth-child(7), th:nth-child(7) { color: red; }
+
+td:hover { background-color: pink; }
+
+.heute {
+    background-color: green;
+    color: white;
+}
